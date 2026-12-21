@@ -74,7 +74,7 @@ analysis can be run under either:
 
 Averages are compared with the limits using EPA's significant-figure
 convention (over at 4.05 ng/L for PFOA and PFOS, 15 ng/L for the others, 1.5
-for the Hazard Index). `--strict` or `rounding=False` counts anything above
+for the Hazard Index). `pfasselect national --strict`, or `rounding=False` in the screening functions, counts anything above
 the printed limit instead.
 
 ## Checked against EPA's own numbers
@@ -138,7 +138,7 @@ Run with `pfasselect national` or `python experiments/run_all.py national`.
 
 ## Where the cost curves and practice disagree
 
-For a groundwater profile near the national median (PFOA 9, PFOS 12 ng/L),
+For a groundwater profile near the national median (PFOA 9, PFOS 12, PFHxS 6 and PFBS 5 ng/L, under the 2026 proposal),
 ion exchange screens cheapest at every one of 60 combinations of flow (0.05
 to 50 MGD) and TOC (0.5 to 3.0 mg/L). Carbon typically costs about 1.4 times
 as much, narrowing to a near tie at the largest plants, and reverse osmosis
@@ -191,7 +191,7 @@ tie, and attaches every caveat that applies to the profile.
 
 ```bash
 pip install -e ".[dev]"
-pytest                              # 27 tests, offline
+pytest                              # 28 tests, offline
 python experiments/run_all.py       # all studies; downloads UCMR 5 (14 MB) once
 ```
 
@@ -222,6 +222,12 @@ The selection framework extends the treatment comparison in:
 > Rahaman, T., Hossain, M.I., & Sathi, M.A. (2024). Advanced Filtration
 > Techniques in Environmental Engineering. *American Journal of Science and
 > Learning for Development*, 3(2), 22–32.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 

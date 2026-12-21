@@ -6,5 +6,5 @@ __pycache__/
 build/
 dist/
 
-# EPA downloads (large): fetched by `pfasselect ucmr`
+# EPA downloads (large): created when the experiments are run
 /data/
