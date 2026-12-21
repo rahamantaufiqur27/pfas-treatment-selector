@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "entry_points": 26255,
+    "systems": 10240,
+    "systems_by_size": {
+      "L": 4348,
+      "S": 5892
+    },
+    "npdwr_2024": {
+      "entry_points_over": 2044,
+      "systems_over": 1162,
+      "systems_over_by_size": {
+        "L": 684,
+        "S": 478
+      },
+      "systems_by_trigger": {
+        "PFOA": 798,
+        "PFOS": 900,
+        "PFHxS": 66,
+        "PFNA": 9,
+        "HFPO-DA": 8,
+        "hazard_index": 80
+      }
+    },
+    "proposed_2026": {
+      "entry_points_over": 2028,
+      "systems_over": 1153,
+      "systems_over_by_size": {
+        "L": 682,
+        "S": 471
+      },
+      "systems_by_trigger": {
+        "PFOA": 798,
+        "PFOS": 900
+      }
+    }
+  },
+  "strict_reading_systems_over": {
+    "npdwr_2024": 1175,
+    "proposed_2026": 1155
+  },
+  "comparison_with_epa_table_4": {
+    "systems_with_full_sets": {
+      "ours": 10240,
+      "epa": 10129,
+      "diff_pct": 1.1
+    },
+    "systems_over": {
+      "ours": 1162,
+      "epa": 1136,
+      "diff_pct": 2.3
+    },
+    "PFOA": {
+      "ours": 798,
+      "epa": 779,
+      "diff_pct": 2.4
+    },
+    "PFOS": {
+      "ours": 900,
+      "epa": 875,
+      "diff_pct": 2.9
+    },
+    "PFHxS": {
+      "ours": 66,
+      "epa": 66,
+      "diff_pct": 0.0
+    },
+    "PFNA": {
+      "ours": 9,
+      "epa": 9,
+      "diff_pct": 0.0
+    },
+    "HFPO-DA": {
+      "ours": 8,
+      "epa": 8,
+      "diff_pct": 0.0
+    },
+    "hazard_index": {
+      "ours": 80,
+      "epa": 80,
+      "diff_pct": 0.0
+    }
+  },
+  "entry_points_needing_treatment": 2044,
+  "required_removal": {
+    "median": 0.5837387368331993,
+    "p90": 0.827027027027027,
+    "share_under_50pct": 0.3639921722113503,
+    "share_over_90pct": 0.028864970645792562
+  },
+  "total_pfas_ng_l": {
+    "median": 25.275,
+    "p90": 76.835
+  },
+  "gac_controlling_compound_toc2": {
+    "PFOA": 1009,
+    "PFOS": 932,
+    "PFHxS": 93,
+    "HFPO-DA": 9,
+    "PFNA": 1
+  },
+  "gac_bed_volumes_median": {
+    "toc_0.5": 101616.43484419264,
+    "toc_2.0": 44718.434844192634
+  },
+  "gac_impractical_share_toc2": 0.0004892367906066397,
+  "ix_bed_volumes_median": 297294.8494336283,
+  "ix_not_assessable": 9,
+  "reported_existing_pfas_treatment_facilities": {
+    "NMT": 12442,
+    "GAC": 338,
+    "OTH": 174,
+    "IEX": 138,
+    "PAC": 29,
+    "NRO": 17,
+    "MFL": 17,
+    "UVL": 13,
+    "BAC": 11,
+    "OZN": 4
+  }
+}

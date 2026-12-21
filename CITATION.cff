@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the article whose treatment comparison it extends."
+title: "pfasselect: screening-level PFAS treatment selection"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Rahaman
+    given-names: Taufiqur
+    affiliation: "Lamar University"
+preferred-citation:
+  type: article
+  title: "Advanced Filtration Techniques in Environmental Engineering"
+  authors:
+    - family-names: Rahaman
+      given-names: Taufiqur
+    - family-names: Hossain
+      given-names: M. I.
+    - family-names: Sathi
+      given-names: M. A.
+  journal: "American Journal of Science and Learning for Development"
+  volume: 3
+  issue: 2
+  start: 22
+  end: 32
+  year: 2024

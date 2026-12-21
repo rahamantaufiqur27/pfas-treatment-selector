@@ -1,0 +1,276 @@
+{
+  "required_removal": {
+    "PFOA": 0.9542857142857143,
+    "PFOS": 0.9878787878787879
+  },
+  "rows": [
+    {
+      "case": "regression bed life",
+      "technology": "GAC",
+      "system_size": "25-500",
+      "bed_volumes": [
+        75000,
+        25000
+      ],
+      "ours_low": 611,
+      "ours_high": 1232,
+      "epa_low": 607,
+      "epa_high": 1241,
+      "diff_low_pct": 0.6,
+      "diff_high_pct": -0.7
+    },
+    {
+      "case": "regression bed life",
+      "technology": "GAC",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        75000,
+        25000
+      ],
+      "ours_low": 201,
+      "ours_high": 456,
+      "epa_low": 203,
+      "epa_high": 484,
+      "diff_low_pct": -0.9,
+      "diff_high_pct": -5.9
+    },
+    {
+      "case": "regression bed life",
+      "technology": "GAC",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        75000,
+        25000
+      ],
+      "ours_low": 177,
+      "ours_high": 396,
+      "epa_low": 178,
+      "epa_high": 417,
+      "diff_low_pct": -0.4,
+      "diff_high_pct": -5.0
+    },
+    {
+      "case": "regression bed life",
+      "technology": "IX",
+      "system_size": "25-500",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 567,
+      "ours_high": 999,
+      "epa_low": 563,
+      "epa_high": 990,
+      "diff_low_pct": 0.8,
+      "diff_high_pct": 0.9
+    },
+    {
+      "case": "regression bed life",
+      "technology": "IX",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 171,
+      "ours_high": 351,
+      "epa_low": 171,
+      "epa_high": 351,
+      "diff_low_pct": -0.3,
+      "diff_high_pct": 0.0
+    },
+    {
+      "case": "regression bed life",
+      "technology": "IX",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 145,
+      "ours_high": 284,
+      "epa_low": 145,
+      "epa_high": 284,
+      "diff_low_pct": 0.1,
+      "diff_high_pct": -0.1
+    },
+    {
+      "case": "regression bed life",
+      "technology": "RO",
+      "system_size": "25-500",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 4376,
+      "ours_high": 5276,
+      "epa_low": 4332,
+      "epa_high": 5224,
+      "diff_low_pct": 1.0,
+      "diff_high_pct": 1.0
+    },
+    {
+      "case": "regression bed life",
+      "technology": "RO",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 720,
+      "ours_high": 1323,
+      "epa_low": 721,
+      "epa_high": 1324,
+      "diff_low_pct": -0.1,
+      "diff_high_pct": -0.1
+    },
+    {
+      "case": "regression bed life",
+      "technology": "RO",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 389,
+      "ours_high": 544,
+      "epa_low": 388,
+      "epa_high": 544,
+      "diff_low_pct": 0.2,
+      "diff_high_pct": -0.0
+    },
+    {
+      "case": "matched bed life",
+      "technology": "GAC",
+      "system_size": "25-500",
+      "bed_volumes": [
+        70000,
+        15000
+      ],
+      "ours_low": 612,
+      "ours_high": 1251,
+      "epa_low": 607,
+      "epa_high": 1241,
+      "diff_low_pct": 0.7,
+      "diff_high_pct": 0.8
+    },
+    {
+      "case": "matched bed life",
+      "technology": "GAC",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        70000,
+        15000
+      ],
+      "ours_low": 202,
+      "ours_high": 484,
+      "epa_low": 203,
+      "epa_high": 484,
+      "diff_low_pct": -0.3,
+      "diff_high_pct": -0.0
+    },
+    {
+      "case": "matched bed life",
+      "technology": "GAC",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        70000,
+        15000
+      ],
+      "ours_low": 178,
+      "ours_high": 417,
+      "epa_low": 178,
+      "epa_high": 417,
+      "diff_low_pct": 0.2,
+      "diff_high_pct": 0.0
+    },
+    {
+      "case": "matched bed life",
+      "technology": "IX",
+      "system_size": "25-500",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 567,
+      "ours_high": 999,
+      "epa_low": 563,
+      "epa_high": 990,
+      "diff_low_pct": 0.8,
+      "diff_high_pct": 0.9
+    },
+    {
+      "case": "matched bed life",
+      "technology": "IX",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 171,
+      "ours_high": 351,
+      "epa_low": 171,
+      "epa_high": 351,
+      "diff_low_pct": -0.3,
+      "diff_high_pct": 0.0
+    },
+    {
+      "case": "matched bed life",
+      "technology": "IX",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        180000,
+        140000
+      ],
+      "ours_low": 145,
+      "ours_high": 284,
+      "epa_low": 145,
+      "epa_high": 284,
+      "diff_low_pct": 0.1,
+      "diff_high_pct": -0.1
+    },
+    {
+      "case": "matched bed life",
+      "technology": "RO",
+      "system_size": "25-500",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 4376,
+      "ours_high": 5276,
+      "epa_low": 4332,
+      "epa_high": 5224,
+      "diff_low_pct": 1.0,
+      "diff_high_pct": 1.0
+    },
+    {
+      "case": "matched bed life",
+      "technology": "RO",
+      "system_size": "501-3,300",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 720,
+      "ours_high": 1323,
+      "epa_low": 721,
+      "epa_high": 1324,
+      "diff_low_pct": -0.1,
+      "diff_high_pct": -0.1
+    },
+    {
+      "case": "matched bed life",
+      "technology": "RO",
+      "system_size": "3,301-10,000",
+      "bed_volumes": [
+        null
+      ],
+      "ours_low": 389,
+      "ours_high": 544,
+      "epa_low": 388,
+      "epa_high": 544,
+      "diff_low_pct": 0.2,
+      "diff_high_pct": -0.0
+    }
+  ],
+  "max_abs_diff_pct": {
+    "matched bed life": 1.0,
+    "regression bed life": 5.9
+  }
+}
